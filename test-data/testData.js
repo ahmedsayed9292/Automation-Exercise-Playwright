@@ -1,0 +1,22 @@
+module.exports = {
+  Gender: 'M',
+  VALID_NAME: 'John',
+  VALID_PASSWORD: 'p@ssw0rd',
+  EXISTING_EMAIL: 'm19@gmail.com',
+  UNIQUE_EMAIL_SUFFIX: '@example.com',
+  BIRTH_DAY: 20,
+  BIRTH_MONTH: 'April',
+  BIRTH_YEAR: 2002,
+  FIRST_NAME: 'John',
+  LAST_NAME: 'Doe',
+  COMPANY: 'ITI',
+  ADDRESS1: 'Smart Village',
+  ADDRESS2: 'Fifth Street',
+  COUNTRY: 'Canada',
+  STATE: 'UK',
+  CITY: 'RedMounted',
+  ZIP_CODE: 203040,
+  MOBILE: '+20304050',
+  WRONG_EMAIL: 'testtest@gmail.com',
+  WRONG_PASSWORD: 'testtest'
+};
